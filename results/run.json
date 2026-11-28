@@ -1,0 +1,107 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "gpu": "NVIDIA GeForce RTX 5070",
+  "seed": 471,
+  "steps": 48,
+  "train_cases": 256,
+  "test_cases": 144,
+  "train_families": [
+    "bikes",
+    "garden",
+    "office",
+    "paper"
+  ],
+  "test_families": [
+    "audio",
+    "ceramics",
+    "photo"
+  ],
+  "methods": {
+    "default": {
+      "json": [
+        128,
+        144
+      ],
+      "tool": [
+        82,
+        144
+      ],
+      "arguments": [
+        64,
+        96
+      ],
+      "execution": [
+        64,
+        96
+      ],
+      "false_call": [
+        46,
+        48
+      ],
+      "errors": {
+        "ok": 64,
+        "invalid_envelope": 16,
+        "false_call": 46,
+        "invalid_arguments": 14,
+        "wrong_arguments": 4
+      }
+    },
+    "prompt": {
+      "json": [
+        144,
+        144
+      ],
+      "tool": [
+        96,
+        144
+      ],
+      "arguments": [
+        85,
+        96
+      ],
+      "execution": [
+        85,
+        96
+      ],
+      "false_call": [
+        48,
+        48
+      ],
+      "errors": {
+        "wrong_arguments": 5,
+        "invalid_arguments": 6,
+        "ok": 85,
+        "false_call": 48
+      }
+    },
+    "lora": {
+      "json": [
+        144,
+        144
+      ],
+      "tool": [
+        133,
+        144
+      ],
+      "arguments": [
+        80,
+        96
+      ],
+      "execution": [
+        80,
+        96
+      ],
+      "false_call": [
+        0,
+        48
+      ],
+      "errors": {
+        "ok": 128,
+        "invalid_arguments": 5,
+        "wrong_tool": 11
+      }
+    }
+  },
+  "training_seconds": 23.249084919000097
+}
