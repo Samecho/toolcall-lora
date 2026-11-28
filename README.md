@@ -22,6 +22,6 @@ The same Qwen2.5-1.5B-Instruct weights and greedy decoding settings are used for
 
 Four inventory families are used for training and three for evaluation. The held-out families use different tool names, item and location keys, combinations of item and site, and wording. The prompt always supplies the available schemas. The scorer validates the JSON envelope, checks the requested meaning, and runs the chosen call against a deterministic inventory simulator.
 
-The two prompt variants reached identical JSON validity after the detailed prompt was added. The adapter's gain came from cases where a lookup would have been unnecessary, such as a reminder to check stock tomorrow. It also abstained on some real lookup requests and sometimes confused the item with the location. These are synthetic cases from a single split and seed.
+The adapter improved cases where a lookup would have been unnecessary, such as a reminder to check stock tomorrow. It also abstained on some real lookup requests and sometimes confused the item with the location. These are synthetic cases from a single split and seed.
 
 Training uses PyTorch, Transformers, PEFT and TRL's completion-only SFT path. [Qwen checkpoint](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/tree/989aa7980e4cf806f80c7fef2b1adb7bc71aa306) · [TRL SFTTrainer](https://huggingface.co/docs/trl/en/sft_trainer).
