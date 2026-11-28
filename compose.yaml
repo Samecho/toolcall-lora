@@ -1,0 +1,11 @@
+services:
+  experiment:
+    build: .
+    gpus: all
+    volumes:
+      - model-cache:/cache
+      - ./out:/work/out
+    command: ["bash", "run.sh"]
+
+volumes:
+  model-cache:
